@@ -21,5 +21,5 @@ npx skills add tell-k/sciolist
 - **[digesta](https://github.com/tell-k/digesta)**
   - Turns a meeting or study-session recording and its transcript into minutes, a graphic recording, and a digest video (built for Japanese meetings)
 - **[sciolist](https://github.com/tell-k/sciolist)**
-  - Turns source material (PDFs, web pages) into a series of narrated explainer videos and a page for watching, searching and taking notes (built for Japanese)
+  - Turns source material (PDFs, slides, documents, images, web pages) into a series of narrated explainer videos and a page for watching, searching and taking notes (built for Japanese)
   - Requires digesta, which builds the videos
