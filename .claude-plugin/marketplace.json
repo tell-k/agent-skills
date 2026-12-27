@@ -27,6 +27,27 @@
       ],
       "category": "productivity",
       "license": "MIT"
+    },
+    {
+      "name": "sciolist",
+      "source": {
+        "source": "github",
+        "repo": "tell-k/sciolist"
+      },
+      "description": "Turns source material (PDFs, web pages) into a series of narrated explainer videos and a page for watching, searching and taking notes (built for Japanese). Requires the digesta plugin.",
+      "author": {
+        "name": "tell-k"
+      },
+      "repository": "https://github.com/tell-k/sciolist",
+      "keywords": [
+        "learning",
+        "explainer",
+        "video",
+        "pdf",
+        "digest"
+      ],
+      "category": "productivity",
+      "license": "MIT"
     }
   ]
 }
